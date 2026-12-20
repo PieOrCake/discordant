@@ -29,6 +29,7 @@ inline const std::vector<MapGroup>& GetMapGroups() {
             { 335u,  "Claw Island" },
             { 873u,  "Southsun Cove" },
             { 929u,  "The Crown Pavilion" },
+            { 1154u, "Special Forces Training Area" },
             { 1155u, "Lion's Arch Aerodrome" },
             { 1483u, "Memory of Old Lion's Arch" },
             { 19u,   "Plains of Ashford" },
